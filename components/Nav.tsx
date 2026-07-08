@@ -1,0 +1,2 @@
+import Image from 'next/image';
+export default function Nav(){return <div className="nav"><div className="container nav-inner"><a className="brand" href="/"><Image src="/assets/three-oak-symbol.png" alt="Three Oak symbol" width={64} height={64}/><div><strong>THREE OAK</strong><span>CABINETRY</span></div></a><div className="menu"><a href="#works">Works</a><a href="#process">Process</a><a href="#contact">Contact</a><a href="/admin">Admin</a></div></div></div>}
